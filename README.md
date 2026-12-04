@@ -100,7 +100,7 @@ All pairs use 696 x 1048, 8 steps, Euler/simple, CFG 1.0, denoise 1.0, `krea2_tu
 - The **text-only Qwen3-VL-2B INT8 ConvRot** text encoder (1.74 GB): [qwen3vl_2b_int8_convrot_text_only.safetensors](https://huggingface.co/PotatoForge/qwen3-vl-2b-int8-convrot/resolve/main/qwen3vl_2b_int8_convrot_text_only.safetensors?download=true).
   - It is the full 2B INT8 ConvRot with the vision tower removed. Krea 2 conditions on text only, so the conditioning is bit-identical to the full 2B's. The [full file](https://huggingface.co/PotatoForge/qwen3-vl-2b-int8-convrot/resolve/main/qwen3vl_2b_int8_convrot.safetensors?download=true) (2.54 GB) also works with the same adapter.
   - Two small vision tensors are kept so that ComfyUI recognises the file as Qwen3-VL-2B. **ComfyUI logs about 100 "Missing weight for layer visual..." warnings and a "clip missing" list when it loads this file. They are expected and harmless for text prompts.** The file cannot be used for image inputs such as captioning an image with the encoder.
-- The projection adapter (~126 MB), fitted on features of that INT8 ConvRot 2B: [krea_qwen3vl_2b_to_4b_adapter.safetensors](https://github.com/bakapotatolord/krea2-smaller-encoder/releases/download/adapter-4160-train/krea_qwen3vl_2b_to_4b_adapter.safetensors).
+- The projection adapter (~126 MB), fitted on features of that INT8 ConvRot 2B: [krea_qwen3vl_2b_to_4b_adapter.safetensors](https://github.com/bakapotatolord/krea2-smaller-encoder/releases/download/adapter-4160-train/krea_qwen3vl_2b_to_4b_adapter.safetensors). It is also on [Hugging Face](https://huggingface.co/PotatoForge/krea2-qwen3vl-2b-encoder-adapter).
 
 The adapter works only with the 2B. If you load Krea 2's own 4B encoder, the node tells you that the adapter is not needed.
 
