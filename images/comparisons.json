@@ -1,0 +1,148 @@
+{
+  "adapter": {
+    "file": "krea_qwen3vl_2b_to_4b_adapter.safetensors",
+    "sha256": "89fcbe861e317877a8aaaccaf4f76bab771f0ffbdda4503bd708373c29ccb644"
+  },
+  "comparisons": [
+    {
+      "case": "street",
+      "prompt": "Street fashion photo of a cute Korean woman in her mid twenties on a Hongdae street in the evening. She has a short black bob with a red hair clip, winks playfully and holds a peace sign beside her cheek. She wears a lavender cardigan, a white pleated skirt and a small yellow crossbody bag, and holds a stick of pink cotton candy. Next to her, a corgi in a blue bandana looks up at the cotton candy. Neon shop signs glow in the background, including one that reads \"SWEET NIGHT\". Soft front lighting, shallow depth of field, photorealistic.",
+      "seed": 13463146136,
+      "settings": {
+        "width": 696,
+        "height": 1048,
+        "steps": 8,
+        "cfg": 1.0,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1.0,
+        "model": "krea2_turbo_int8_convrot.safetensors",
+        "vae": "qwen_image_vae.safetensors"
+      },
+      "images": {
+        "original_4b": {
+          "file": "street_original_4b.png",
+          "text_encoder": "qwen3vl_4b_int8_convrot.safetensors",
+          "sha256": "3f3f69a1e611f7907c3dff19e2a85422ec840f916da968689b0e537042c377d2"
+        },
+        "projected_2b": {
+          "file": "street_projected_2b.png",
+          "text_encoder": "qwen3vl_2b_int8_convrot_textonly.safetensors",
+          "sha256": "193ffd0b0d1b91b89b245643616045034dd129eefa37fab7ae5af4f131ab5f3b"
+        }
+      }
+    },
+    {
+      "case": "breakfast",
+      "prompt": "Top-down photo of a wooden breakfast table. Exactly three blue ceramic mugs are lined up along the top edge. In the center is a round plate with two fried eggs. To the left of the plate lie a silver fork and a folded red napkin. To the right is a glass jar of honey with a wooden dipper. In the bottom right corner a ginger cat's paw reaches toward a single croissant. Soft window light from the left, sharp focus.",
+      "seed": 43634737,
+      "settings": {
+        "width": 696,
+        "height": 1048,
+        "steps": 8,
+        "cfg": 1.0,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1.0,
+        "model": "krea2_turbo_int8_convrot.safetensors",
+        "vae": "qwen_image_vae.safetensors"
+      },
+      "images": {
+        "original_4b": {
+          "file": "breakfast_original_4b.png",
+          "text_encoder": "qwen3vl_4b_int8_convrot.safetensors",
+          "sha256": "5404d82ef3dde80e9735edf2601f43a60c4ee20a39a6444082a24ad963036a12"
+        },
+        "projected_2b": {
+          "file": "breakfast_projected_2b.png",
+          "text_encoder": "qwen3vl_2b_int8_convrot_textonly.safetensors",
+          "sha256": "f8df232c13b1678e792b65bfd81af5ee4d4d3db4aa3cc0ab2195aede4578cd97"
+        }
+      }
+    },
+    {
+      "case": "market",
+      "prompt": "A wide, front-facing documentary photograph of an outdoor market stall with one long wooden counter running horizontally across the frame. There are exactly three people and one dog, clearly separated from each other.\n\nLEFT THIRD, BEHIND THE COUNTER: a bearded male fishmonger in a striped navy apron stands behind the wooden counter, facing the camera. The counter hides his legs. He weighs one silver fish on a brass scale that sits on the left end of the counter.\n\nCENTER, IN FRONT OF THE COUNTER: an elderly woman in a mustard-yellow headscarf stands in front of the wooden counter, on the camera side, facing the camera. Her whole body is visible from head to shoes, and her body blocks part of the counter. She is not behind the counter. She holds a wicker basket filled with orange carrots and green leeks.\n\nRIGHT THIRD, IN FRONT OF THE COUNTER: a young boy in a red hooded jacket stands in front of the wooden counter, facing sideways to the right. He points at a wooden crate of oranges on the right end of the counter.\n\nBOTTOM LEFT CORNER, ON THE GROUND IN FRONT OF THE COUNTER: one small brown dog sits on the pavement.\n\nBACKGROUND, ABOVE AND BEHIND EVERYONE: a green canvas awning spans the top of the stall.\n\nWet pavement, soft grey overcast light, 35mm lens, everything in focus.",
+      "seed": 5124512515,
+      "settings": {
+        "width": 696,
+        "height": 1048,
+        "steps": 8,
+        "cfg": 1.0,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1.0,
+        "model": "krea2_turbo_int8_convrot.safetensors",
+        "vae": "qwen_image_vae.safetensors"
+      },
+      "images": {
+        "original_4b": {
+          "file": "market_original_4b.png",
+          "text_encoder": "qwen3vl_4b_int8_convrot.safetensors",
+          "sha256": "66a7b22ee291a3a514e86de8aff3656a48fc803a1b412b2819942b0ead906576"
+        },
+        "projected_2b": {
+          "file": "market_projected_2b.png",
+          "text_encoder": "qwen3vl_2b_int8_convrot_textonly.safetensors",
+          "sha256": "cd7e652d1ec3f5aaa9e67372e1200ba3d15090c8b39790be326d0bee45845e11"
+        }
+      }
+    },
+    {
+      "case": "lake",
+      "prompt": "Wide shot of a mountain lake at sunrise. In the foreground, a red canoe with two paddles rests on a pebble beach beside a green canvas backpack. In the midground, a woman in an orange life vest stands knee-deep in the water, casting a fishing line, while a moose drinks on the far left. In the background, a small log cabin with smoke rising from its chimney sits under snow-capped peaks. Pink clouds reflected in still water.",
+      "seed": 46234626,
+      "settings": {
+        "width": 696,
+        "height": 1048,
+        "steps": 8,
+        "cfg": 1.0,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1.0,
+        "model": "krea2_turbo_int8_convrot.safetensors",
+        "vae": "qwen_image_vae.safetensors"
+      },
+      "images": {
+        "original_4b": {
+          "file": "lake_original_4b.png",
+          "text_encoder": "qwen3vl_4b_int8_convrot.safetensors",
+          "sha256": "81e05a4134f23762d68f533bea656f90bd7368712450a4589303ea769eaf117f"
+        },
+        "projected_2b": {
+          "file": "lake_projected_2b.png",
+          "text_encoder": "qwen3vl_2b_int8_convrot_textonly.safetensors",
+          "sha256": "aa750d32dfaacc2c30ef70a04adb021d4b4c13adf732a9a75786ceabee343558"
+        }
+      }
+    },
+    {
+      "case": "florist",
+      "prompt": "A young woman with wavy auburn hair and freckles, wearing a cream linen apron over a striped blue shirt, arranges sunflowers in a tin bucket inside a cozy flower shop. A chalkboard sign behind her reads \"FRESH TODAY\". Morning sunlight through the front window, natural colors, photorealistic.",
+      "seed": 4151321,
+      "settings": {
+        "width": 696,
+        "height": 1048,
+        "steps": 8,
+        "cfg": 1.0,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1.0,
+        "model": "krea2_turbo_int8_convrot.safetensors",
+        "vae": "qwen_image_vae.safetensors"
+      },
+      "images": {
+        "original_4b": {
+          "file": "florist_original_4b.png",
+          "text_encoder": "qwen3vl_4b_int8_convrot.safetensors",
+          "sha256": "840693c1b1a8632a185f2c4e8b07c8409bd9e562d8ac30739dc451866a74917c"
+        },
+        "projected_2b": {
+          "file": "florist_projected_2b.png",
+          "text_encoder": "qwen3vl_2b_int8_convrot_textonly.safetensors",
+          "sha256": "9d0cd6a9d77158749f87a67585d3f02d42653972eeb0c98b420bf7a9065f7ac0"
+        }
+      }
+    }
+  ]
+}
