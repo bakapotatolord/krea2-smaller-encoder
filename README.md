@@ -200,6 +200,13 @@ This project was inspired by [ComfyUI-ClipProj](https://github.com/nicolab28/Com
 
 This project is **vibe coded-ish**: I use AI to help research, write code and run experiments, while I review the proposed steps, verify the work and inspect the results as development progresses. It's an AI-assisted project with hands-on human oversight, and the testing limits are documented above.
 
+## License
+
+- **Code** (the custom node, tests and workflow): [GPL-3.0](LICENSE).
+- **Adapter weights** (`krea_qwen3vl_2b_to_4b_adapter.safetensors`): distributed under the [Krea 2 Community License Agreement](https://www.krea.ai/krea-2-licensing), with a [copy](LICENSE-KREA.pdf) and the required [Notice](Notice). Among other terms, it limits commercial use and requires following Krea's Acceptable Use Policy; read it before using or redistributing the weights.
+
+This is an independent project, not endorsed by or affiliated with Krea. The Qwen3-VL encoder and the Krea 2 models have their own licenses.
+
 ## Tests
 
 `python -B -m unittest discover -s tests` with any Python that has Torch and safetensors; ComfyUI is not needed.
