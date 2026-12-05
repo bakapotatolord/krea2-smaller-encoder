@@ -196,6 +196,20 @@ The adapter node prepares a cloned CLIP branch that asks the 2B for its hidden s
 
 This project was inspired by [ComfyUI-ClipProj](https://github.com/nicolab28/ComfyUI-ClipProj) by [nicolab28](https://github.com/nicolab28), which demonstrated replacing a larger text encoder with a smaller encoder and a learned feature projection. Thanks to nicolab28 for sharing the approach, calibration methods and experiments that motivated this Krea 2 adaptation.
 
+### Prompt datasets
+
+Sources of the fitting and evaluation prompts include:
+
+| Dataset | Used for | License listed on Hugging Face |
+| --- | --- | --- |
+| [google/docci](https://huggingface.co/datasets/google/docci) (DOCCI) | Long image descriptions | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [CHang/ROVI](https://huggingface.co/datasets/CHang/ROVI) (ROVI) | Layout-style and structured prompts | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [OpenGVLab/InternVL-SA-1B-Caption](https://huggingface.co/datasets/OpenGVLab/InternVL-SA-1B-Caption) | Chinese captions | MIT |
+| [fancyfeast/joy-captioning-20250408a](https://huggingface.co/datasets/fancyfeast/joy-captioning-20250408a) (JoyCaption) | Long captions, mostly adult | MIT |
+| [jtatman/stable-diffusion-prompts-stats-full-uncensored](https://huggingface.co/datasets/jtatman/stable-diffusion-prompts-stats-full-uncensored) | Short tag-style prompts, SFW and adult | None listed |
+
+The source text was screened and subsampled, and partly modified: ROVI labels and boxes were converted into layout-style prompts, markup was cleaned from some tag prompts, and some prompts were rewritten into other formats with a local language model. The dataset authors do not endorse this project. The prompts themselves are not distributed here.
+
 ## How this project is built
 
 This project is **vibe coded-ish**: I use AI to help research, write code and run experiments, while I review the proposed steps, verify the work and inspect the results as development progresses. It's an AI-assisted project with hands-on human oversight, and the testing limits are documented above.
